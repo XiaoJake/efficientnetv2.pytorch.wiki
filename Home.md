@@ -1,0 +1,2 @@
+谷歌在EfficientNet的基础上，引入了Fused-MBConv到搜索空间中；同时为渐进式学习引入了自适应正则强度调整机制，组合得到了EfficientNetV2，它在多个基准数据集上取得了SOTA性能，且训练速度更快。
+比如EfficientNetV2取得了87.3%的top1精度且训练速度快5-11倍。
